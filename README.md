@@ -1,2 +1,2 @@
-# Tsehay-A-Ayele.github.io
-Professional Portfolio – Tsehay Asrat Ayele
+# tsehayayele.github.io
+Professional Portfolio – Tsehay A Ayele
