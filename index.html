@@ -1,0 +1,619 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Tsehay Ayele | Professional Portfolio</title>
+
+  <meta name="description" content="Tsehay Ayele's professional portfolio — program leadership, education, technology, and workforce development.">
+
+  <style>
+    :root {
+      --navy: #142D46;
+      --navy-light: #203F5D;
+      --beige: #E8DFD0;
+      --gold: #B28B55;
+      --white: #FFFFFF;
+      --light: #F7F8FA;
+      --text: #263442;
+      --muted: #687684;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      line-height: 1.7;
+      background: var(--white);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
+    /* Navigation */
+
+    header {
+      background: var(--white);
+      border-bottom: 1px solid #E8EBEF;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      color: var(--navy);
+      font-size: 21px;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 23px;
+      font-size: 14px;
+      color: var(--navy);
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    /* Hero section */
+
+    .hero {
+      background: var(--navy);
+      color: var(--white);
+      padding: 105px 0 110px;
+    }
+
+    .eyebrow {
+      color: var(--beige);
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 12px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(42px, 7vw, 66px);
+      line-height: 1.15;
+      margin-bottom: 18px;
+      font-weight: 700;
+    }
+
+    .hero h2 {
+      font-size: clamp(19px, 3vw, 25px);
+      font-weight: 400;
+      color: var(--beige);
+      margin-bottom: 23px;
+    }
+
+    .hero p {
+      max-width: 680px;
+      font-size: 18px;
+      color: #E4EAF0;
+      margin-bottom: 32px;
+    }
+
+    .button {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--white);
+      padding: 12px 25px;
+      border-radius: 4px;
+      font-weight: bold;
+      font-size: 14px;
+      transition: 0.2s;
+    }
+
+    .button:hover {
+      background: #96703F;
+    }
+
+    /* General sections */
+
+    section {
+      padding: 82px 0;
+      scroll-margin-top: 76px;
+    }
+
+    .section-label {
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 12px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      color: var(--navy);
+      font-size: 34px;
+      margin-bottom: 18px;
+    }
+
+    .section-intro {
+      color: var(--muted);
+      max-width: 720px;
+      margin-bottom: 35px;
+    }
+
+    /* Core expertise */
+
+    .expertise {
+      background: var(--light);
+    }
+
+    .expertise-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .expertise-card {
+      background: var(--white);
+      padding: 30px;
+      border-radius: 6px;
+      border: 1px solid #E8EBEF;
+      border-top: 3px solid var(--gold);
+      transition: transform 0.2s;
+    }
+
+    .expertise-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .expertise-card h3 {
+      color: var(--navy);
+      font-size: 21px;
+      margin-bottom: 8px;
+    }
+
+    .expertise-card p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    /* About */
+
+    .about-content {
+      max-width: 850px;
+    }
+
+    .about-content p {
+      margin-bottom: 18px;
+      color: var(--muted);
+    }
+
+    /* Experience */
+
+    .experience {
+      background: var(--light);
+    }
+
+    .experience-item {
+      background: var(--white);
+      border-left: 3px solid var(--gold);
+      padding: 24px 28px;
+      margin-bottom: 18px;
+      border-radius: 4px;
+    }
+
+    .experience-item h3 {
+      color: var(--navy);
+      font-size: 20px;
+      margin-bottom: 4px;
+    }
+
+    .experience-item .role {
+      color: var(--gold);
+      font-weight: bold;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .experience-item p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    /* Projects */
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .project-card {
+      border: 1px solid #E8EBEF;
+      padding: 27px;
+      border-radius: 6px;
+    }
+
+    .project-card h3 {
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .project-card p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    /* Education */
+
+    .education {
+      background: var(--light);
+    }
+
+    .education-content {
+      max-width: 800px;
+    }
+
+    .education-content p {
+      margin-bottom: 14px;
+      color: var(--muted);
+    }
+
+    /* Contact */
+
+    .contact {
+      background: var(--navy);
+      color: var(--white);
+      text-align: center;
+    }
+
+    .contact .section-title {
+      color: var(--white);
+    }
+
+    .contact p {
+      color: #E4EAF0;
+      margin-bottom: 25px;
+    }
+
+    /* Footer */
+
+    footer {
+      background: #102338;
+      color: #D8E0E8;
+      text-align: center;
+      padding: 24px 15px;
+      font-size: 13px;
+    }
+
+    footer p + p {
+      margin-top: 5px;
+    }
+
+    /* Mobile layout */
+
+    @media (max-width: 700px) {
+      nav {
+        flex-direction: column;
+        padding: 15px 0;
+      }
+
+      .nav-links {
+        justify-content: center;
+        gap: 12px 18px;
+      }
+
+      .hero {
+        padding: 75px 0;
+      }
+
+      section {
+        padding: 60px 0;
+      }
+
+      .expertise-grid,
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section-title {
+        font-size: 29px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#home" class="logo">Tsehay Ayele</a>
+
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#expertise">Expertise</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HOMEPAGE INTRODUCTION -->
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="eyebrow">Professional Portfolio</div>
+
+        <h1>Tsehay Ayele</h1>
+
+        <h2>
+          Program Leadership | Education | Workforce Development
+        </h2>
+
+        <p>
+          Bridging education, technology, and workforce development
+          to create opportunities and sustainable impact.
+        </p>
+
+        <a href="#about" class="button">Explore My Work</a>
+      </div>
+    </section>
+
+    <!-- CORE EXPERTISE -->
+    <section class="expertise" id="expertise">
+      <div class="container">
+        <div class="section-label">What I Bring</div>
+        <h2 class="section-title">Core Expertise</h2>
+
+        <p class="section-intro">
+          My professional work brings together leadership,
+          education, technology, and workforce development.
+        </p>
+
+        <div class="expertise-grid">
+
+          <div class="expertise-card">
+            <h3>Program Leadership</h3>
+            <p>Planning, implementation and oversight</p>
+          </div>
+
+          <div class="expertise-card">
+            <h3>Education</h3>
+            <p>Education systems and learning</p>
+          </div>
+
+          <div class="expertise-card">
+            <h3>Technology</h3>
+            <p>Cloud, digital learning and IT</p>
+          </div>
+
+          <div class="expertise-card">
+            <h3>Workforce Development</h3>
+            <p>Skills and career pathways</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT ME -->
+    <section id="about">
+      <div class="container">
+        <div class="section-label">My Background</div>
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-content">
+          <p>
+            I am a program and education professional with
+            extensive experience working at the intersection
+            of education, technology, and workforce development.
+          </p>
+
+          <p>
+            Throughout my career, I have contributed to
+            education initiatives, technology-enabled learning,
+            digital transformation, and workforce development
+            programs. My experience spans international
+            development, technology education, and professional
+            training environments.
+          </p>
+
+          <p>
+            I am passionate about building effective programs,
+            strengthening learning systems, developing
+            partnerships, and expanding access to opportunities
+            that help individuals and communities grow.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROFESSIONAL EXPERIENCE -->
+    <section class="experience" id="experience">
+      <div class="container">
+        <div class="section-label">My Career</div>
+        <h2 class="section-title">Professional Experience</h2>
+
+        <p class="section-intro">
+          A career spanning program management, education,
+          technology, and workforce development.
+        </p>
+
+        <div class="experience-item">
+          <h3>Captiva Solutions</h3>
+          <div class="role">Training Program Manager</div>
+          <p>
+            Supporting cybersecurity training program
+            management, learner experience, workforce
+            development initiatives, and employer partnerships.
+          </p>
+        </div>
+
+        <div class="experience-item">
+          <h3>University of Maryland Extension</h3>
+          <div class="role">Digital Literacy and Technology Programs</div>
+          <p>
+            Contributed to digital literacy, digital navigation,
+            and technology support initiatives that help
+            individuals build digital skills and access resources.
+          </p>
+        </div>
+
+        <div class="experience-item">
+          <h3>Generation USA</h3>
+          <div class="role">Technology Training and Instruction</div>
+          <p>
+            Supported technology education and workforce
+            preparation through instruction and learner
+            development in cloud support and operations.
+          </p>
+        </div>
+
+        <div class="experience-item">
+          <h3>UNICEF</h3>
+          <div class="role">Education, Technology and Program Support</div>
+          <p>
+            Contributed to international development initiatives,
+            education-related systems, and technology-enabled
+            program operations.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTED PROJECTS -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-label">Selected Work</div>
+        <h2 class="section-title">Projects & Initiatives</h2>
+
+        <p class="section-intro">
+          Examples of professional work and areas of contribution.
+          More detailed project profiles can be added here.
+        </p>
+
+        <div class="projects-grid">
+
+          <div class="project-card">
+            <h3>Workforce Development Programs</h3>
+            <p>
+              Program planning, training coordination,
+              learner support, and career pathway initiatives
+              connecting education with employment opportunities.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <h3>Technology-Enabled Learning</h3>
+            <p>
+              Technology education, digital learning,
+              and initiatives that help learners develop
+              practical technology skills.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <h3>Education Systems and Program Support</h3>
+            <p>
+              Experience contributing to education systems,
+              program operations, and technology-supported
+              institutional processes.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <h3>Cybersecurity Workforce Training</h3>
+            <p>
+              Training program coordination, learner
+              engagement, certification pathways, and
+              employer collaboration.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION AND CERTIFICATIONS -->
+    <section class="education" id="education">
+      <div class="container">
+        <div class="section-label">Professional Growth</div>
+        <h2 class="section-title">Education & Certifications</h2>
+
+        <div class="education-content">
+          <p>
+            This section will highlight my academic background,
+            professional training, and industry certifications.
+          </p>
+
+          <p>
+            <strong>Technology Certification:</strong>
+            AWS Certified Cloud Practitioner
+          </p>
+
+          <!-- Add verified degrees, institutions, and other
+               certifications here before publishing. -->
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-label">Let's Connect</div>
+        <h2 class="section-title">Contact Me</h2>
+
+        <p>
+          I welcome opportunities to connect with professionals,
+          organizations, and partners working across education,
+          technology, and workforce development.
+        </p>
+
+        <!-- Replace the email address below with your
+             professional email address. -->
+        <a href="mailto:YOUR-EMAIL-ADDRESS" class="button">
+          Get in Touch
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      Program Management · Program Leadership · Education · Technology · Workforce Development
+    </p>
+    <p>© 2026 Tsehay Ayele. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
